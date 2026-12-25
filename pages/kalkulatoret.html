@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulatorët e shëndetit – BMI, ritmi i vrapit | FitPlan360</title>
+  <meta name="description" content="Kalkulatorë falas: indeksi i masës trupore (BMI) dhe ritmi i vrapimit për km.">
+  <meta name="theme-color" content="#0f3d2e">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:ital,wght@0,400..800;1,400..600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="kalkulatoret">
+  <a class="skip-link" href="#main">Kalo te përmbajtja kryesore</a>
+
+  <header class="site-header" data-header>
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="18" fill="currentColor"></rect>
+          <circle cx="32" cy="32" r="16" fill="none" stroke="#3ecf8e" stroke-width="6" stroke-dasharray="76 26" stroke-linecap="round" transform="rotate(-60 32 32)"></circle>
+          <circle cx="45" cy="19" r="5" fill="#ff8a5c"></circle>
+        </svg>
+        <span class="brand-name">FitPlan<b>360</b></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Hap menunë">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Navigimi kryesor">
+        <ul class="nav-list">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="programet.html">Programet</a></li>
+          <li><a href="ushqyerja.html">Ushqyerja</a></li>
+          <li><a aria-current="page" href="kalkulatoret.html">Kalkulatorët</a></li>
+          <li><a href="planifikuesi.html">Planifikuesi</a></li>
+          <li><a href="rrethnesh.html">Rreth nesh</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+        <a class="btn btn-accent btn-sm nav-cta" href="kontakti.html">Provo falas 7 ditë</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero page-hero-compact" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Gjurma">
+          <ol><li><a href="index.html">Ballina</a></li><li aria-current="page">Kalkulatorët</li></ol>
+        </nav>
+        <h1 id="page-title" class="h1">Njih <span class="hl">numrat</span> e trupit tënd</h1>
+        <p class="lead">Të dhënat llogariten direkt në shfletuesin tënd.</p>
+      </div>
+    </section>
+
+    <div class="container tools-grid">
+      <section class="tool-card" id="bmi" aria-labelledby="bmi-title">
+        <h2 id="bmi-title" class="h3">Indeksi i masës trupore (BMI)</h2>
+        <form class="calc-form" data-calc="bmi" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="bmi-height">Gjatësia (cm)</label>
+              <input id="bmi-height" name="height" type="number" min="100" max="250" step="0.1" placeholder="172" required>
+            </div>
+            <div class="form-field">
+              <label for="bmi-weight">Pesha (kg)</label>
+              <input id="bmi-weight" name="weight" type="number" min="30" max="300" step="0.1" placeholder="68.5" required>
+            </div>
+          </div>
+          <button class="btn btn-primary" type="submit">Llogarit BMI</button>
+        </form>
+        <div class="result" data-result="bmi" aria-live="polite" hidden>
+          <p class="result-value"><strong data-bmi-value>0</strong> <span data-bmi-label></span></p>
+        </div>
+      </section>
+
+      <section class="tool-card" id="ritmi" aria-labelledby="pace-title">
+        <h2 id="pace-title" class="h3">Ritmi i vrapit</h2>
+        <p>Shkruaj kohën si <kbd>mm:ss</kbd> ose <kbd>h:mm:ss</kbd>.</p>
+        <form class="calc-form" data-calc="pace" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="pace-distance">Distanca (km)</label>
+              <input id="pace-distance" name="distance" type="text" placeholder="10 ose 5,5" required>
+            </div>
+            <div class="form-field">
+              <label for="pace-time">Koha</label>
+              <input id="pace-time" name="time" type="text" placeholder="52:30" required>
+            </div>
+          </div>
+          <button class="btn btn-primary" type="submit">Llogarit ritmin</button>
+        </form>
+        <div class="result" data-result="pace" aria-live="polite" hidden>
+          <p class="result-value"><strong data-pace-value>0:00</strong> min/km</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+   <footer class="site-footer">
+    <div class="container footer-grid">
+      <section class="footer-brand" aria-labelledby="footer-about">
+        <a aria-label="FitPlan360 – ballina" class="brand brand-light" href="index.html">
+          <span class="brand-name">FitPlan<b>360</b></span>
+        </a>
+        <h2 id="footer-about" class="visually-hidden">Rreth FitPlan360</h2>
+        <p>Stërvitje, ushqyerje dhe rikuperim në një plan të vetëm. Krijuar në Prishtinë.</p>
+      </section>
+
+      <nav class="footer-col" aria-labelledby="footer-explore">
+        <h2 id="footer-explore">Eksploro</h2>
+        <ul>
+          <li><a href="programet.html">Programet e stërvitjes</a></li>
+          <li><a href="ushqyerja.html">Plani i ushqyerjes</a></li>
+          <li><a href="kalkulatoret.html">Kalkulatorët</a></li>
+          <li><a href="planifikuesi.html">Planifikuesi Kanban</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-labelledby="footer-company">
+        <h2 id="footer-company">Kompania</h2>
+        <ul>
+          <li><a href="rrethnesh.html">Rreth nesh</a></li>
+          <li><a href="rrethnesh.html#ekipi">Trajnerët</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+      </nav>
+
+      <section class="footer-col footer-news" aria-labelledby="footer-news-title">
+        <h2 id="footer-news-title">Këshilla çdo të hënë</h2>
+        <form class="newsletter" data-newsletter novalidate>
+          <label class="visually-hidden" for="newsletter-email">Adresa e emailit</label>
+          <div class="newsletter-row">
+            <input id="newsletter-email" type="email" name="email" placeholder="emri@shembull.com" required>
+            <button class="btn btn-accent btn-sm" type="submit">Abonohu</button>
+          </div>
+          <p class="newsletter-msg" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> FitPlan360. Të gjitha të drejtat e rezervuara.</p>
+      <a class="back-top" href="#main" aria-label="Kthehu në krye të faqes">↑</a>
+    </div>
+  </footer>
+</body>
+</html>
