@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planifikuesi Kanban i stërvitjes – FitPlan360</title>
+  <meta name="description" content="Organizo javën e stërvitjes me tabelën Kanban të FitPlan360.">
+  <meta name="theme-color" content="#0f3d2e">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:ital,wght@0,400..800;1,400..600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="planifikuesi">
+  <a class="skip-link" href="#main">Kalo te përmbajtja kryesore</a>
+
+  <header class="site-header" data-header>
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="18" fill="currentColor"></rect>
+          <circle cx="32" cy="32" r="16" fill="none" stroke="#3ecf8e" stroke-width="6" stroke-dasharray="76 26" stroke-linecap="round" transform="rotate(-60 32 32)"></circle>
+          <circle cx="45" cy="19" r="5" fill="#ff8a5c"></circle>
+        </svg>
+        <span class="brand-name">FitPlan<b>360</b></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Hap menunë">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Navigimi kryesor">
+        <ul class="nav-list">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="programet.html">Programet</a></li>
+          <li><a href="ushqyerja.html">Ushqyerja</a></li>
+          <li><a href="kalkulatoret.html">Kalkulatorët</a></li>
+          <li><a aria-current="page" href="planifikuesi.html">Planifikuesi</a></li>
+          <li><a href="rrethnesh.html">Rreth nesh</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+        <a class="btn btn-accent btn-sm nav-cta" href="kontakti.html">Provo falas 7 ditë</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="planner-page">
+    <section class="page-hero page-hero-compact" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Gjurma">
+          <ol><li><a href="index.html">Ballina</a></li><li aria-current="page">Planifikuesi</li></ol>
+        </nav>
+        <h1 id="page-title" class="h1">Java jote, në një <span class="hl">tabelë</span></h1>
+        <p class="lead">Shto seanca stërvitjeje, vakte dhe zakone. (Versioni i plotë interaktiv me React gjendet në folderin <code>react/</code>.)</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div id="kanban-root" class="kanban-root">
+        <noscript><p>Planifikuesi kërkon JavaScript të aktivizuar.</p></noscript>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section class="footer-brand" aria-labelledby="footer-about">
+        <a aria-label="FitPlan360 – ballina" class="brand brand-light" href="index.html">
+          <span class="brand-name">FitPlan<b>360</b></span>
+        </a>
+        <h2 id="footer-about" class="visually-hidden">Rreth FitPlan360</h2>
+        <p>Stërvitje, ushqyerje dhe rikuperim në një plan të vetëm. Krijuar në Prishtinë.</p>
+      </section>
+
+      <nav class="footer-col" aria-labelledby="footer-explore">
+        <h2 id="footer-explore">Eksploro</h2>
+        <ul>
+          <li><a href="programet.html">Programet e stërvitjes</a></li>
+          <li><a href="ushqyerja.html">Plani i ushqyerjes</a></li>
+          <li><a href="kalkulatoret.html">Kalkulatorët</a></li>
+          <li><a href="planifikuesi.html">Planifikuesi Kanban</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-labelledby="footer-company">
+        <h2 id="footer-company">Kompania</h2>
+        <ul>
+          <li><a href="rrethnesh.html">Rreth nesh</a></li>
+          <li><a href="rrethnesh.html#ekipi">Trajnerët</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+      </nav>
+
+      <section class="footer-col footer-news" aria-labelledby="footer-news-title">
+        <h2 id="footer-news-title">Këshilla çdo të hënë</h2>
+        <form class="newsletter" data-newsletter novalidate>
+          <label class="visually-hidden" for="newsletter-email">Adresa e emailit</label>
+          <div class="newsletter-row">
+            <input id="newsletter-email" type="email" name="email" placeholder="emri@shembull.com" required>
+            <button class="btn btn-accent btn-sm" type="submit">Abonohu</button>
+          </div>
+          <p class="newsletter-msg" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> FitPlan360. Të gjitha të drejtat e rezervuara.</p>
+      <a class="back-top" href="#main" aria-label="Kthehu në krye të faqes">↑</a>
+    </div>
+  </footer>
+</body>
+</html>
