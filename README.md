@@ -1,6 +1,8 @@
 # FitPlan360
 
-Faqe web për stërvitje, ushqyerje dhe mirëqenie, me programe, kalkulatorë dhe planifikues javor.
+**FitPlan360** është një aplikacion ueb i krijuar për të ndihmuar përdoruesit në menaxhimin e rutinës së fitnesit dhe ushqyerjes. Përmes një ndërfaqeje të pastër dhe responsive, platforma ofron programe stërvitore të filtrueshme, receta të shëndetshme, planifikues javor (Kanban) dhe kalkulatorë interaktivë (BMI dhe Pace) të ndërtuar me React.
+
+Realizuar për lëndën Programimi në Ueb nga Ana e Klientit — FIEK, Universiteti i Prishtinës.
 
 ## Funksionalitetet
 - **Ballina:** data e sotme, këshilla e ditës, kalendari javor, numërimi mbrapsht për sfidën dhe slider me dëshmi (jQuery).
@@ -12,11 +14,16 @@ Faqe web për stërvitje, ushqyerje dhe mirëqenie, me programe, kalkulatorë dh
 - **Kontakti:** formë me validim. Është demo dhe nuk dërgon mesazhe në server.
 
 ## Teknologjitë
-HTML5, CSS3, JavaScript, jQuery, React, Material UI, Vite
+* **HTML5:** Strukturë semantike (`header`, `nav`, `main`, `section`, `footer`), forma interaktive, SEO (`title`, `meta description`, `alt` për imazhe) dhe aksesueshmëri (`label`, `aria-*`, `skip-link`).
+* **CSS3:** Dizajn i pastër dhe plotësisht responsiv (Desktop, Tablet, Mobile) duke përdorur Flexbox, CSS Grid, Box Model, pseudo-klasa (`:hover`, `:focus`) dhe tranzicione të lëmuara, të centralizuara në `assets/css/style.css`.
+* **JavaScript & jQuery:** Logjika interaktive e faqes (`js/script.js`) — manipulim i DOM-it, filtrim dinamik i programeve stërvitore, menaxhim i planifikuesit javor (Kanban), validim i formave (kontakti dhe newsletter) me mesazhe gabimi/suksesi dhe efekte vizuale me jQuery.
+* **React + Vite:** Ndërtimi modular i kalkulatorëve (`BmiCalculator.jsx` dhe `PaceCalculator.jsx`) me menaxhim të gjendjes (`state`) dhe ndërfaqe konsistente.
+* **Git & GitHub:** Menaxhimi i versioneve, puna me branch-e të veçanta (`finalizimi_i_projektit`) dhe bashkimi i kodit përmes Pull Requests.
 
 ## Si përdoret
 1. Klono projektin:
-   `git clone https://github.com/AlbinaMehmetii/Projekti-FitPlan360.git`
+   ```bash
+   git clone https://github.com/AlbinaMehmetii/Projekti-FitPlan360.git`
 2. Hape folderin në VS Code.
 3. Kliko me të djathtën mbi `pages/index.html` dhe zgjidh **Open with Live Server**.
 4. Lëviz nëpër faqe përmes menusë.
@@ -31,13 +38,35 @@ npm run dev
 ```
 
 ## Struktura
-- `pages/` faqet HTML
-- `assets/` stilet dhe fotot
-- `js/` kodi JavaScript
-- `react/` versioni React
+Projekti-FitPlan360/
+├── pages/
+│   ├── index.html          # Faqja kryesore (Ballina)
+│   ├── programet.html      # Programet e stërvitjes me filtrim
+│   ├── ushqyerja.html      # Plani i ushqyerjes dhe recetat
+│   ├── kalkulatoret.html   # Kalkulatorët (integron komponentët React)
+│   ├── planifikuesi.html   # Planifikuesi javor (Kanban)
+│   ├── rrethnesh.html      # Rreth nesh, misioni dhe ekipi i trajnerëve
+│   └── kontakti.html       # Forma e kontaktit
+├── assets/
+│   ├── css/
+│   │   └── style.css       # Stilet kryesore (centralizuar për të gjitha faqet)
+│   └── img/                # Imazhet e përdorura në projekt (p.sh. team.jpeg)
+├── js/
+│   └── script.js           # Funksionalitetet interaktive dhe validimi i formave
+├── react/                  # Moduli i kalkulatorëve (React + Vite)
+│   ├── src/
+│   │   └── components/
+│   │       ├── BmiCalculator.jsx   # Kalkulatori i BMI-së
+│   │       └── PaceCalculator.jsx  # Kalkulatori i ritmit të vrapimit (Pace)
+│   └── package.json
+└── README.md
 
 ## Ekipi
-- **Albina Mehmeti** (Team Lead)
-- **Merva Abazi**
-- **Eliza Alimusaj**
-- **Ilajda Kotere**
+
+* **Team Leader:** Albina Mehmeti (`@AlbinaMehmetii`)– Menaxhimi i repository-t, rishikimi (review), koordinimi i ekipit dhe aprovimi i Pull Requests.
+* **Anëtare:** Merva Abazi (`@merva-abazi`)
+* **Anëtare:** Ilajda Kotere (`@ilajdakotere`)
+* **Anëtare:** Eliza Alimusaj (`@elizaalimusaj-max`)
+ 
+
+**Mësimdhënëset:** Prof. Ass. Dr. Dhuratë Hyseni, Ass. MSc. Ariana Kadriu
