@@ -1,6 +1,4 @@
 import { useState } from "react";
-import { Paper, Typography, TextField, Button, Stack, Alert } from "@mui/material";
-import MonitorWeightIcon from "@mui/icons-material/MonitorWeight";
 
 export default function BmiCalculator({ title = "Indeksi i masës trupore (BMI)" }) {
   const [height, setHeight] = useState("");
@@ -44,60 +42,61 @@ export default function BmiCalculator({ title = "Indeksi i masës trupore (BMI)"
   };
 
   return (
-    <Paper
-      elevation={0}
-      sx={{
-        p: 3.5,
-        borderRadius: 4,
-        border: "1px solid rgba(15, 61, 46, 0.14)",
-        backgroundColor: "#fcfbf6",
-      }}
-    >
-<Stack direction="row" spacing={1.5} sx={{ alignItems: "center", mb: 2 }}>        <MonitorWeightIcon sx={{ color: "#1d7a55" }} />
-<Typography variant="h6" sx={{ fontWeight: 800, color: "#0b2e23" }}>          {title}
-        </Typography>
-      </Stack>
+    <section className="bmi-card" aria-label={title}>
+      <div className="bmi-header">
+        <span className="bmi-icon" aria-hidden="true">
+          ⚖️
+        </span>
+        <h2 className="bmi-title">{title}</h2>
+      </div>
 
-      <Stack component="form" onSubmit={handleSubmit} spacing={2.5} noValidate>
-        <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
-          <TextField
-            label="Gjatësia (cm)"
-            type="number"
-            placeholder="172"
-            value={height}
-            onChange={(e) => setHeight(e.target.value)}
-            slotProps={{ htmlInput: { min: 1, step: "any" } }}
-            fullWidth
-            required
-          />
-          <TextField
-            label="Pesha (kg)"
-            type="number"
-            placeholder="68.5"
-            value={weight}
-            onChange={(e) => setWeight(e.target.value)}
-            slotProps={{ htmlInput: { min: 1, step: "any" } }}
-            fullWidth
-            required
-          />
-        </Stack>
+      <form className="bmi-form" onSubmit={handleSubmit} noValidate>
+        <div className="bmi-inputs">
+          <div className="bmi-field">
+            <label htmlFor="bmi-height">Gjatësia (cm)</label>
+            <input
+              id="bmi-height"
+              type="number"
+              min="1"
+              step="any"
+              placeholder="172"
+              value={height}
+              onChange={(e) => setHeight(e.target.value)}
+              required
+            />
+          </div>
 
-        <Button
-          type="submit"
-          variant="contained"
-          size="large"
-          sx={{ borderRadius: 99, fontWeight: 700, alignSelf: "flex-start", px: 4 }}
-        >
+          <div className="bmi-field">
+            <label htmlFor="bmi-weight">Pesha (kg)</label>
+            <input
+              id="bmi-weight"
+              type="number"
+              min="1"
+              step="any"
+              placeholder="68.5"
+              value={weight}
+              onChange={(e) => setWeight(e.target.value)}
+              required
+            />
+          </div>
+        </div>
+
+        <button type="submit" className="bmi-submit">
           Llogarit BMI
-        </Button>
+        </button>
 
-        {error && <Alert severity="error">{error}</Alert>}
-        {result && (
-          <Alert severity={result.severity}>
-            BMI yt është <strong>{result.bmi}</strong> ({result.label})
-          </Alert>
+        {error && (
+          <div className="bmi-alert bmi-alert--error" role="alert">
+            {error}
+          </div>
         )}
-      </Stack>
-    </Paper>
+
+        {result && (
+          <div className={`bmi-alert bmi-alert--${result.severity}`} role="status">
+            BMI yt është <strong>{result.bmi}</strong> ({result.label})
+          </div>
+        )}
+      </form>
+    </section>
   );
 }
