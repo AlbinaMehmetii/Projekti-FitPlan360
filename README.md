@@ -38,28 +38,24 @@ npm run dev
 ```
 
 ## Struktura
-Projekti-FitPlan360/
-├── pages/
-│   ├── index.html          # Faqja kryesore (Ballina)
-│   ├── programet.html      # Programet e stërvitjes me filtrim
-│   ├── ushqyerja.html      # Plani i ushqyerjes dhe recetat
-│   ├── kalkulatoret.html   # Kalkulatorët (integron komponentët React)
-│   ├── planifikuesi.html   # Planifikuesi javor (Kanban)
-│   ├── rrethnesh.html      # Rreth nesh, misioni dhe ekipi i trajnerëve
-│   └── kontakti.html       # Forma e kontaktit
-├── assets/
-│   ├── css/
-│   │   └── style.css       # Stilet kryesore (centralizuar për të gjitha faqet)
-│   └── img/                # Imazhet e përdorura në projekt (p.sh. team.jpeg)
-├── js/
-│   └── script.js           # Funksionalitetet interaktive dhe validimi i formave
-├── react/                  # Moduli i kalkulatorëve (React + Vite)
-│   ├── src/
-│   │   └── components/
-│   │       ├── BmiCalculator.jsx   # Kalkulatori i BMI-së
-│   │       └── PaceCalculator.jsx  # Kalkulatori i ritmit të vrapimit (Pace)
-│   └── package.json
-└── README.md
+Projekti është i organizuar në dy pjesë kryesore:
+
+* **Pjesa kryesore (HTML5, CSS3, JavaScript & jQuery):**
+  * `pages/index.html` – Faqja kryesore (Ballina)
+  * `pages/programet.html` – Programet e stërvitjes me kërkim dhe filtrim
+  * `pages/ushqyerja.html` – Plani i ushqyerjes dhe recetat
+  * `pages/kalkulatoret.html` – Kalkulatorët e integruar
+  * `pages/planifikuesi.html` – Planifikuesi javor (Kanban)
+  * `pages/rrethnesh.html` – Misioni, ekipi dhe pyetjet e shpeshta
+  * `pages/kontakti.html` – Forma e kontaktit me validim
+  * `assets/css/style.css` – Stilet e centralizuara të dizajnit
+  * `assets/img/` – Imazhet e përdorura në projekt
+  * `js/script.js` – Logjika interaktive dhe validimi i formave
+* **`/react`** – Moduli i kalkulatorëve i ndërtuar me React dhe Vite:
+  * `src/components/BmiCalculator.jsx` – Kalkulatori i BMI-së
+  * `src/components/PaceCalculator.jsx` – Kalkulatori i ritmit të vrapimit (Pace)
+  * `package.json` – Varësitë dhe skriptet e React
+* `README.md` – Dokumentacioni i projektit
 
 ## Ekipi
 
