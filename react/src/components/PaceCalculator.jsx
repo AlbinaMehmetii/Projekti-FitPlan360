@@ -1,3 +1,12 @@
+import { useState } from "react";
+import { Paper, Typography, TextField, Button, Stack, Alert } from "@mui/material";
+import DirectionsRunIcon from "@mui/icons-material/DirectionsRun";
+function PaceCalculator({ title = "Ritmi i vrapit" }) {
+  const [distance, setDistance] = useState("");
+  const [time, setTime] = useState("");
+  const [pace, setPace] = useState("");
+  const [error, setError] = useState("");
+
 const handleSubmit = (e) => {
   e.preventDefault();
   const dist = Number.parseFloat(distance.replace(",", ".").trim());
@@ -39,4 +48,57 @@ const handleSubmit = (e) => {
 
   setError("");
   setPace(`${min}:${sec} min/km`);
-};
+}; 
+return (
+  <Paper
+    elevation={0}
+    sx={{
+      p: 3.5,
+      borderRadius: 4,
+      border: "1px solid rgba(15, 61, 46, 0.14)",
+      backgroundColor: "#fcfbf6",
+    }}
+  >
+    <Stack direction="row" spacing={1.5} sx={{ alignItems: "center", mb: 2 }}>
+      <DirectionsRunIcon sx={{ color: "#1d7a55" }} />
+<Typography variant="h6" sx={{ fontWeight: 800, color: "#0b2e23" }}>        {title}
+      </Typography>
+    </Stack>
+
+    <Stack component="form" onSubmit={handleSubmit} spacing={2.5} noValidate>
+      <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
+        <TextField
+          label="Distanca (km)"
+          value={distance}
+          onChange={(e) => setDistance(e.target.value)}
+          placeholder="p.sh. 10"
+          fullWidth
+          required
+        />
+        <TextField
+          label="Koha (mm:ss ose h:mm:ss)"
+          value={time}
+          onChange={(e) => setTime(e.target.value)}
+          placeholder="p.sh. 52:30"
+          fullWidth
+          required
+        />
+      </Stack>
+
+      <Button
+        type="submit"
+        variant="contained"
+        size="large"
+        sx={{ borderRadius: 99, fontWeight: 700, alignSelf: "flex-start", px: 4 }}
+      >
+        Llogarit Pace
+      </Button>
+
+      {error && <Alert severity="error">{error}</Alert>}
+      {pace && <Alert severity="success">Pace: {pace}</Alert>}
+    </Stack>
+  </Paper>
+);
+}
+
+export default PaceCalculator;
