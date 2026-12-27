@@ -119,11 +119,13 @@ function initNewsletterForm() {
 
 /* 4. PROGRAMET (filter, map, search, sort) */
 const PROGRAMS = [
- { id: 1, title: "Forca Bazë 3×", category: "forca", level: "Fillestar", weeks: 8, home: false, img:"../assets/img/strength.jpeg", desc: "Tre seanca në javë me ushtrimet që ndërtojnë themelet." },
- { id: 2, title: "Nga 0 në 5 km", category: "kardio", level: "Fillestar", weeks: 6, home: true, img: "../assets/img/run.jpeg", desc: "Ec, vrap, përsërit. Deri në 5 km pa ndalur." },
- { id: 3, title: "HIIT 25", category: "hiit", level: "Mesatar", weeks: 4, home: true, img: "../assets/img/hiit.jpeg", desc: "Seanca 25-minutëshe për ditët me pak kohë." },
- { id: 4, title: "Mobilitet & Joga", category: "joga", level: "Fillestar", weeks: 12, home: true, img: "img/yoga.jpeg", desc: "Shpinë më e lirë dhe gjumë më i thellë." }
+  { id: 1, title: "Forca Bazë 3×", category: "forca", level: "Fillestar", weeks: 8, home: false, img: "../assets/img/strength.jpg", desc: "Tre seanca në javë me ushtrimet që ndërtojnë themelet." },
+  { id: 2, title: "Nga 0 në 5 km", category: "kardio", level: "Fillestar", weeks: 6, home: true, img: "../assets/img/cardio.jpg", desc: "Ec, vrap, përsërit. Deri në 5 km pa ndalur." },
+  { id: 3, title: "HIIT 25", category: "hiit", level: "Mesatar", weeks: 4, home: true, img: "../assets/img/hiit.jpg", desc: "Seanca 25-minutëshe për ditët me pak kohë." },
+  { id: 4, title: "Mobilitet & Joga", category: "joga", level: "Fillestar", weeks: 12, home: true, img: "../assets/img/yoga.jpg", desc: "Shpinë më e lirë dhe gjumë më i thellë." },
+ 
 ];
+
 
 function initProgramsPage() {
  const grid = document.querySelector("[data-programs]");
