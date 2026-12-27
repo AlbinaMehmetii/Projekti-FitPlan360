@@ -800,3 +800,827 @@ h4 {
     flex: 1;
     padding: 22px;
 }
+
+.program-meta,
+.filters,
+.filter-chips,
+.filter-fields,
+.legend,
+.modal-actions,
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+}
+
+.filters {
+    justify-content: space-between;
+    margin-bottom: 18px;
+    padding: 18px;
+    border-radius: var(--radius-lg);
+    background: var(--paper);
+}
+
+.filter-chip,
+.tab,
+.billing-toggle button {
+    padding: 10px 18px;
+    border: 1.5px solid var(--line-strong);
+    border-radius: 50px;
+    background: transparent;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.filter-chip.is-active,
+.tab[aria-selected=true],
+.billing-toggle button.is-active {
+    background: var(--forest-800);
+    color: #fff;
+}
+
+.field {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 14px;
+    border-radius: 50px;
+    background: var(--cream);
+}
+
+.field input,
+.field select {
+    padding: 10px 0;
+    border: 0;
+    background: transparent;
+}
+
+.field svg {
+    width: 18px;
+}
+
+.empty-state {
+    padding: 64px 20px;
+    border: 2px dashed var(--line-strong);
+    border-radius: var(--radius-lg);
+    text-align: center;
+}
+
+.modal {
+    width: min(94vw, 760px);
+    max-height: 90vh;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-lg);
+    background: var(--paper);
+}
+
+.modal::backdrop {
+    background: #07221999;
+}
+
+.modal-inner {
+    position: relative;
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+}
+
+.modal-body {
+    padding: 32px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* 9. TABELAT */
+.table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    background: var(--paper);
+}
+
+.data-table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+}
+
+.data-table th,
+.data-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+}
+
+.data-table thead th,
+.data-table tfoot tr {
+    background: var(--cream);
+}
+
+.data-table tbody tr:hover,
+.data-table .is-today {
+    background: var(--mint-100);
+}
+
+.class-pill {
+    display: inline-block;
+    padding: 5px 12px;
+    border: 0;
+    border-radius: 50px;
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.c-forca {
+    background: var(--forest-800);
+    color: #fff;
+}
+
+.c-kardio {
+    background: var(--apricot-200);
+}
+
+.c-hiit {
+    background: var(--sun-300);
+}
+
+.c-joga {
+    background: var(--mint-200);
+}
+
+/* 10. ÇMIMET, KOMENTET, FAQ, CTA */
+.billing-toggle {
+    display: inline-flex;
+    gap: 6px;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.price-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.price strong {
+    font: 800 3rem var(--font-display);
+    color: var(--forest-900);
+}
+
+.price-features {
+    flex: 1;
+    margin-block: 20px;
+    list-style: none;
+}
+
+.price-features li {
+    margin-bottom: 10px;
+}
+
+.price-features li::before {
+    content: "✓ ";
+    color: var(--emerald-500);
+    font-weight: 800;
+}
+
+.price-badge {
+    position: absolute;
+    top: -13px;
+    right: 24px;
+    padding: 5px 14px;
+    border-radius: 50px;
+    background: var(--apricot-500);
+    font-size: .78rem;
+    font-weight: 800;
+}
+
+.testimonials {
+    background: var(--forest-900);
+    color: #fff;
+}
+
+.testi-grid,
+.faq-grid,
+.macros-grid,
+.story-grid,
+.contact-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items: start;
+    gap: 48px;
+}
+
+.testi {
+    display: none;
+    margin: 0;
+}
+
+.testi.is-active {
+    display: block;
+}
+
+.testi p {
+    font: 500 clamp(1.4rem, 2.6vw, 2rem)/1.35 var(--font-display);
+}
+
+.testi footer,
+.testi-nav {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.testi cite {
+    display: flex;
+    flex-direction: column;
+    font-style: normal;
+}
+
+.avatar,
+.coach-avatar {
+    display: grid;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: var(--apricot-500);
+    color: var(--forest-950);
+    font-weight: 800;
+}
+
+.faq-list details {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--paper);
+}
+
+.faq-list summary {
+    padding: 20px 24px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.faq-list details p {
+    padding: 0 24px 20px;
+    margin: 0;
+}
+
+.cta-band {
+    padding-block: 96px;
+    text-align: center;
+    color: #fff;
+    background: radial-gradient(circle at 15% 20%, #3ecf8e59, transparent 45%), radial-gradient(circle at 85% 90%, #ff8a5c59, transparent 40%), var(--forest-800);
+}
+
+/* 11. USHQIMI DHE VEGLAT */
+.donut {
+    --p1: 30;
+    --p2: 45;
+    position: relative;
+    width: min(100%, 380px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: conic-gradient(var(--forest-800) calc(var(--p1)*1%), var(--mint-400) 0 calc((var(--p1) + var(--p2))*1%), var(--apricot-500) 0);
+}
+
+.donut::after {
+    content: "";
+    position: absolute;
+    inset: 22%;
+    border-radius: 50%;
+    background: var(--cream);
+}
+
+.donut-center {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: grid;
+    place-content: center;
+    text-align: center;
+}
+
+.macro-list,
+.macro-bars,
+.tabs {
+    display: grid;
+    gap: 12px;
+    list-style: none;
+}
+
+.tab-list {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+}
+
+.flip-grid,
+.values-grid,
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    list-style: none;
+}
+
+.flip-front,
+.flip-back {
+    padding: 24px;
+    border-radius: var(--radius-lg);
+    background: var(--paper);
+}
+
+.flip-back {
+    margin-top: 8px;
+    background: var(--forest-800);
+    color: #fff;
+}
+
+.flip-back h3 {
+    color: #fff;
+}
+
+.glasses {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.glass {
+    width: 38px;
+    height: 50px;
+    border: 2px solid var(--forest-700);
+    border-radius: 4px 4px 12px 12px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.glass[aria-pressed=true] {
+    background: #4bb8e3;
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+    gap: 22px;
+}
+
+.tool-card-wide {
+    grid-column: 1/-1;
+}
+
+.result {
+    margin-top: 24px;
+    padding: 24px;
+    border-radius: var(--radius);
+    background: var(--cream);
+    color: var(--ink);
+}
+
+.result strong {
+    font-size: 2.8rem;
+}
+
+.gauge {
+    position: relative;
+    display: grid;
+    grid-template-columns: 18.5fr 6.5fr 5fr 10fr;
+    height: 14px;
+}
+
+.gauge-legend {
+    display: grid;
+    grid-template-columns: 18.5fr 6.5fr 5fr 10fr;
+    list-style: none;
+    font-size: .75rem;
+}
+
+.g-under {
+    background: #7cc3e6;
+}
+
+.g-normal {
+    background: var(--mint-400);
+}
+
+.g-over {
+    background: var(--sun-300);
+}
+
+.g-obese {
+    background: var(--apricot-500);
+}
+
+.gauge-needle {
+    position: absolute;
+    top: -7px;
+    left: var(--pos, 50%);
+    width: 6px;
+    height: 28px;
+    background: var(--forest-950);
+}
+
+.macro-bars .bar {
+    height: 10px;
+    border-radius: 50px;
+    background: var(--line);
+    overflow: hidden;
+}
+
+.macro-bars .bar i {
+    display: block;
+    width: var(--w);
+    height: 100%;
+    background: var(--c);
+}
+
+/* 12. RRETH NESH DHE KONTAKTI */
+.team-photo {
+    align-content: end;
+    margin: 0;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    position: relative;
+}
+
+.team-photo figcaption {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fcfbf6e6;
+    border-radius: 999px;
+    padding: 8px 16px;
+    font-size: .9rem;
+    font-weight: 600;
+    text-align: center;
+    width: max-content;
+    max-width: 90%;
+}
+
+.timeline {
+    display: grid;
+    gap: 24px;
+    padding-left: 24px;
+    list-style: none;
+    border-left: 2px solid var(--mint-400);
+}
+
+.coach {
+    text-align: center;
+}
+
+.coach-avatar {
+    width: 92px;
+    height: 92px;
+    margin: 0 auto 18px;
+    font-size: 1.8rem;
+}
+
+.contact-grid {
+    grid-template-columns: 1.5fr 1fr;
+}
+
+.contact-aside,
+.contact-form,
+.calc-form {
+    display: grid;
+    align-content: start;
+    gap: 18px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.form-row-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1.5px solid var(--line-strong);
+    border-radius: 14px;
+    background: #fff;
+}
+
+.form-field textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.form-field [aria-invalid=true] {
+    border-color: var(--danger);
+}
+
+.field-error,
+.form-status.is-error {
+    color: var(--danger);
+}
+
+.form-status.is-success {
+    color: var(--emerald-600);
+}
+
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    border: 0;
+    padding: 0;
+}
+
+.check {
+    display: flex;
+    gap: 12px;
+}
+
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.hours-table th,
+.hours-table td {
+    padding: 12px 0;
+    border-bottom: 1px solid #ffffff1f;
+    text-align: left;
+}
+
+.hours-table .is-today {
+    color: var(--mint-400);
+}
+
+/* 13. FOOTER */
+.site-footer {
+    padding-top: 72px;
+    background: var(--forest-950);
+    color: #ffffffbf;
+}
+
+.site-footer a {
+    color: #fffc;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: var(--mint-400);
+}
+
+.site-footer h2 {
+    font-size: .82rem;
+    text-transform: uppercase;
+    letter-spacing: .14em;
+    color: var(--mint-400);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.4fr;
+    gap: 40px;
+    padding-bottom: 48px;
+}
+
+.footer-col ul {
+    display: grid;
+    gap: 10px;
+    list-style: none;
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+}
+
+.socials svg {
+    width: 20px;
+    height: 20px;
+}
+
+.newsletter-row {
+    display: flex;
+    gap: 8px;
+    padding: 6px;
+    border-radius: 50px;
+    background: #ffffff14;
+}
+
+.newsletter-row input {
+    flex: 1;
+    min-width: 0;
+    padding: 8px 14px;
+    border: 0;
+    background: transparent;
+    color: #fff;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    padding-block: 24px;
+    border-top: 1px solid #ffffff1a;
+}
+
+.status-page {
+    display: grid;
+    place-items: center;
+    min-height: 70vh;
+    text-align: center;
+}
+
+.big-404 {
+    font: 800 clamp(7rem, 22vw, 14rem)/.9 var(--font-display);
+    color: var(--forest-800);
+}
+
+/* 14. RESPONSIVE */
+@keyframes marquee {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width:1120px) {
+
+    .bento,
+    .flip-grid,
+    .values-grid,
+    .team-grid,
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-cta {
+        display: none;
+    }
+}
+
+@media (max-width:920px) {
+    :root {
+        --header-h: 68px;
+    }
+
+    .nav-toggle,
+    .nav-cta {
+        display: block;
+    }
+
+    .site-nav {
+        display: none;
+        position: absolute;
+        top: var(--header-h);
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px;
+        background: var(--paper);
+        box-shadow: var(--shadow);
+    }
+
+    .site-nav.is-open {
+        display: flex;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-grid,
+    .page-hero-grid,
+    .today-grid,
+    .testi-grid,
+    .faq-grid,
+    .macros-grid,
+    .story-grid,
+    .contact-grid,
+    .pricing-grid,
+    .tools-grid,
+    .modal-inner {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width:640px) {
+    .container {
+        width: calc(100% - 28px);
+    }
+
+    .bento,
+    .flip-grid,
+    .values-grid,
+    .team-grid,
+    .footer-grid,
+    .form-row,
+    .step {
+        grid-template-columns: 1fr;
+    }
+
+    .bento-lg,
+    .bento> :nth-child(5) {
+        grid-area: auto;
+    }
+
+    .week-strip {
+        gap: 4px;
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* 15. RREGULLIME */
+/* Emrat mbi fotot e programeve */
+.program-tile,
+.program-tile a {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+}
+
+.tile-body {
+    position: static;
+}
+
+.program-tile .tile-body {
+    position: absolute;
+    inset: auto 0 0;
+}
+
+/* Pika e kuqe te linku i zgjedhur */
+.nav-list a {
+    position: relative;
+}
+
+.nav-list a:hover,
+.nav-list a[aria-current=page] {
+    background: transparent;
+}
+
+.nav-list a[aria-current=page] {
+    font-weight: 800;
+}
+
+.nav-list a[aria-current=page]::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 6px;
+    height: 6px;
+    margin-left: -3px;
+    border-radius: 50%;
+    background: var(--apricot-500);
+}
+
+/* Përgatitja e ushqimit */
+.recipe-steps {
+    margin: 20px 0 0;
+    padding-left: 20px;
+    color: var(--ink-soft);
+}
+
+.recipe-steps li {
+    margin-bottom: 8px;
+}
+
+.recipe-steps li::marker {
+    color: var(--emerald-600);
+    font-weight: 800;
+}
