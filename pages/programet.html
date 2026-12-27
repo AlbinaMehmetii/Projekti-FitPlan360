@@ -52,7 +52,7 @@
             <ol><li><a href="index.html">Ballina</a></li><li aria-current="page">Programet</li></ol>
           </nav>
           <h1 id="page-title" class="h1">Programe që <span class="hl">përshtaten</span> me jetën tënde</h1>
-          <p class="lead">Nga tre seanca forcë në javë deri te joga e mbrëmjes. Filtro sipas nivelit, kohës dhe pajisjeve.</p>
+          <p class="lead">Stërvitje për çdo ritëm — nga forca te joga. Filtro sipas nivelit, kohës dhe pajisjeve.</p>
         </div>
         <figure class="page-hero-img">
           <img src="../assets/img/hiit.jpeg" width="760" height="560" alt="Stërvitje me kërcime mbi kuti në një studio moderne">
@@ -68,6 +68,7 @@
             <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">Të gjitha</button>
             <button type="button" class="filter-chip" data-filter="forca" aria-pressed="false">Forcë</button>
             <button type="button" class="filter-chip" data-filter="kardio" aria-pressed="false">Kardio</button>
+            <button type="button" class="filter-chip" data-filter="hiit" aria-pressed="false">HIIT</button>
             <button type="button" class="filter-chip" data-filter="joga" aria-pressed="false">Joga</button>
           </div>
           <div class="filter-fields">
@@ -113,40 +114,49 @@
 
   <footer class="site-footer">
     <div class="container footer-grid">
-      <section class="footer-brand">
-        <a class="brand brand-light" href="index.html"><span class="brand-name">FitPlan<b>360</b></span></a>
-        <p>Stërvitje, ushqyerje dhe rikuperim në një plan të vetëm.</p>
+      <section class="footer-brand" aria-labelledby="footer-about">
+        <a aria-label="FitPlan360 – ballina" class="brand brand-light" href="index.html">
+          <span class="brand-name">FitPlan<b>360</b></span>
+        </a>
+        <h2 id="footer-about" class="visually-hidden">Rreth FitPlan360</h2>
+        <p>Stërvitje, ushqyerje dhe rikuperim në një plan të vetëm. Krijuar në Prishtinë.</p>
       </section>
-      <nav class="footer-col">
-        <h2>Eksploro</h2>
+
+      <nav class="footer-col" aria-labelledby="footer-explore">
+        <h2 id="footer-explore">Eksploro</h2>
         <ul>
-          <li><a href="programet.html">Programet</a></li>
-          <li><a href="ushqyerja.html">Ushqyerja</a></li>
+          <li><a href="programet.html">Programet e stërvitjes</a></li>
+          <li><a href="ushqyerja.html">Plani i ushqyerjes</a></li>
           <li><a href="kalkulatoret.html">Kalkulatorët</a></li>
-          <li><a href="planifikuesi.html">Planifikuesi</a></li>
+          <li><a href="planifikuesi.html">Planifikuesi Kanban</a></li>
         </ul>
       </nav>
-      <nav class="footer-col">
-        <h2>Kompania</h2>
+
+      <nav class="footer-col" aria-labelledby="footer-company">
+        <h2 id="footer-company">Kompania</h2>
         <ul>
           <li><a href="rrethnesh.html">Rreth nesh</a></li>
+          <li><a href="rrethnesh.html#ekipi">Trajnerët</a></li>
           <li><a href="kontakti.html">Kontakti</a></li>
         </ul>
       </nav>
-      <section class="footer-col footer-news">
-        <h2>Këshilla çdo të hënë</h2>
+
+      <section class="footer-col footer-news" aria-labelledby="footer-news-title">
+        <h2 id="footer-news-title">Këshilla çdo të hënë</h2>
         <form class="newsletter" data-newsletter novalidate>
+          <label class="visually-hidden" for="newsletter-email">Adresa e emailit</label>
           <div class="newsletter-row">
-            <input type="email" name="email" placeholder="emri@shembull.com" required>
+            <input id="newsletter-email" type="email" name="email" placeholder="emri@shembull.com" required>
             <button class="btn btn-accent btn-sm" type="submit">Abonohu</button>
           </div>
           <p class="newsletter-msg" role="status" aria-live="polite"></p>
         </form>
       </section>
     </div>
+
     <div class="container footer-bottom">
-      <p>© <span data-year>2026</span> FitPlan360.</p>
-      <a class="back-top" href="#main" aria-label="Kthehu në krye">↑</a>
+      <p>© <span data-year>2026</span> FitPlan360. Të gjitha të drejtat e rezervuara.</p>
+      <a class="back-top" href="#main" aria-label="Kthehu në krye të faqes">↑</a>
     </div>
   </footer>
 </body>

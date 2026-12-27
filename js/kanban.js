@@ -72,8 +72,7 @@ document.addEventListener("DOMContentLoaded", () => {
           sessionCell.innerHTML = sessions
             .map((s) => {
               const typeLabel = TYPE_LABELS[s.type] || s.type;
-              const text = `${typeLabel} · ${s.title}`;
-              const cls = PILL_CLASSES[s.type];
+const text = s.title.startsWith(typeLabel) ? s.title : `${typeLabel} · ${s.title}`;              const cls = PILL_CLASSES[s.type];
               return cls
                 ? `<span class="class-pill ${cls}">${escapeHtml(text)}</span>`
                 : escapeHtml(text);

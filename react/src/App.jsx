@@ -8,7 +8,7 @@ import {
   CssBaseline,
 } from "@mui/material";
 import BmiCalculator from "./components/BmiCalculator";
-import PaceCalculator from "./components/PaceCalculator";
+import PaceCalculator from './components/PaceCalculator.jsx';
 import "./App.css";
 
 const theme = createTheme({
@@ -37,13 +37,13 @@ export default function App() {
             "radial-gradient(900px 400px at 90% -10%, rgba(62,207,142,0.18), transparent)",
         }}
       >
-        <Container maxWidth="lg" className="calc-shell">
+        <Container maxwidth="lg" className="calc-shell">
           <Box className="calc-header">
             <span className="calc-kicker">FitPlan360 · React + Material UI</span>
             <Typography variant="h3" fontWeight={800} className="calc-title" gutterBottom>
               Kalkulatorët e shëndetit
             </Typography>
-            <Typography variant="body1" color="text.secondary" maxWidth={600}>
+            <Typography variant="body1" color="text.secondary" maxwidth={600}>
               Njih numrat e trupit tënd. Të dhënat llogariten direkt në shfletuesin tënd.
             </Typography>
           </Box>

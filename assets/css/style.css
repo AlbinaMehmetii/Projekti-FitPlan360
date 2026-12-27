@@ -1514,6 +1514,11 @@ h4 {
         transform: translateX(-50%);
     }
 }
+@keyframes fade-up {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: none; }
+}
+.hero-title, .page-hero .h1, .page-hero .lead { animation: fade-up .8s ease both; }
 
 @media (max-width:1120px) {
 
@@ -1965,4 +1970,79 @@ h4 {
 .program-body {
     flex: 1;
     padding: 22px;
+}
+/* ===== Rreth nesh ===== */
+.about-hero-split {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.about-hero-photo {
+  margin: 0;
+}
+
+.about-hero-photo img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 18px 40px rgba(15, 61, 46, 0.14);
+  display: block;
+}
+
+.about-hero-photo figcaption {
+  margin-top: 0.65rem;
+  font-size: 0.875rem;
+  opacity: 0.75;
+}
+
+.coach-bio {
+  font-size: 0.9rem;
+  opacity: 0.78;
+  margin-top: 0.35rem;
+}
+
+.about-cta {
+  background: #0f3d2e;
+  color: #f6f3ea;
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.about-cta h2 {
+  color: #f6f3ea;
+  margin: 0 0 0.35rem;
+}
+
+.about-cta p {
+  margin: 0;
+  opacity: 0.85;
+  max-width: 52ch;
+}
+
+.about-cta-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.btn-outline-light {
+  border: 1px solid rgba(246, 243, 234, 0.35);
+  color: #f6f3ea;
+}
+
+@media (max-width: 860px) {
+  .about-hero-split {
+    grid-template-columns: 1fr;
+  }
+  .about-hero-photo img {
+    height: 260px;
+  }
 }

@@ -202,6 +202,7 @@ function initCalculatorsPage() {
  const bmiForm = document.querySelector('[data-calc="bmi"]');
  bmiForm?.addEventListener("submit", (e) => {
  e.preventDefault();
+ if (!bmiForm.checkValidity()) return bmiForm.reportValidity();
  const h = parseFloat(bmiForm.height.value) / 100;
  const w = parseFloat(bmiForm.weight.value);
  if (!h || !w) return;
@@ -259,16 +260,24 @@ function initNutritionPage() {
 
 /* 7. FORMULARI I KONTAKTIT */
 function initContactForm() {
- const form = document.querySelector("[data-contact-form]");
- form?.addEventListener("submit", (e) => {
- e.preventDefault();
- const status = form.querySelector(".form-status");
- if (status) {
- status.textContent = "Mesazhi u dërgua me sukses! Ju kontaktojmë brenda 24 orësh.";
- status.style.color = "var(--emerald-600)";
- }
- form.reset();
- });
+  const form = document.querySelector("[data-contact-form]");
+  form?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const status = form.querySelector(".form-status");
+    const invalid = [...form.querySelectorAll("input, textarea")]
+      .find((el) => !el.value.trim() || !el.checkValidity());
+
+    if (invalid) {
+      status.textContent = "Ju lutem plotësoni saktë të gjitha fushat.";
+      status.style.color = "var(--danger)";
+      invalid.focus();
+      return;
+    }
+
+    status.textContent = "Mesazhi u dërgua me sukses! Ju kontaktojmë brenda 24 orësh.";
+    status.style.color = "var(--emerald-600)";
+    form.reset();
+  });
 }
 
 /* 8. JQUERY – Slider i dëshmive */

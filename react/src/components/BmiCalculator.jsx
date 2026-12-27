@@ -53,10 +53,8 @@ export default function BmiCalculator({ title = "Indeksi i masës trupore (BMI)"
         backgroundColor: "#fcfbf6",
       }}
     >
-      <Stack direction="row" spacing={1.5} alignItems="center" mb={2}>
-        <MonitorWeightIcon sx={{ color: "#1d7a55" }} />
-        <Typography variant="h6" fontWeight={800} color="#0b2e23">
-          {title}
+<Stack direction="row" spacing={1.5} sx={{ alignItems: "center", mb: 2 }}>        <MonitorWeightIcon sx={{ color: "#1d7a55" }} />
+<Typography variant="h6" sx={{ fontWeight: 800, color: "#0b2e23" }}>          {title}
         </Typography>
       </Stack>
 
