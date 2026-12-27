@@ -85,8 +85,6 @@ ol {
     padding: 0;
 }
 
-}
-
 p {
     margin: 0 0 1em;
 }
@@ -135,8 +133,6 @@ h4 {
 
 .skip-link:focus {
     top: 12px;
-}
-
 }
 
 :focus-visible {
@@ -1673,8 +1669,6 @@ h4 {
     color: var(--emerald-600);
     font-weight: 800;
 }
-}
-
 .ring-track {
     stroke: var(--mint-100);
 }
@@ -1954,7 +1948,6 @@ h4 {
     position: relative;
     aspect-ratio: 16/10;
 }
-
 .program-media .chip,
 .level-badge {
     position: absolute;
