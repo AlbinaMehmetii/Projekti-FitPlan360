@@ -10,8 +10,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:ital,wght@0,400..800;1,400..600&display=swap">
   <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/kanban.css">
   <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
   <script src="../js/script.js" defer></script>
+  <script src="../js/kanban.js" defer></script>
 </head>
 <body data-page="planifikuesi">
   <a class="skip-link" href="#main">Kalo te përmbajtja kryesore</a>
@@ -47,11 +49,9 @@
   <main id="main" class="planner-page">
     <section class="page-hero page-hero-compact" aria-labelledby="page-title">
       <div class="container">
-        <nav class="breadcrumb" aria-label="Gjurma">
-          <ol><li><a href="index.html">Ballina</a></li><li aria-current="page">Planifikuesi</li></ol>
-        </nav>
-        <h1 id="page-title" class="h1">Java jote, në një <span class="hl">tabelë</span></h1>
-        <p class="lead">Shto seanca stërvitjeje, vakte dhe zakone. (Versioni i plotë interaktiv me React gjendet në folderin <code>react/</code>.)</p>
+        <nav class="breadcrumb" aria-label="Gjurma"><ol><li><a href="index.html">Ballina</a></li><li aria-current="page">Planifikuesi</li></ol></nav>
+        <h1 id="page-title" class="h1">Planifiko javën, shiko <span class="hl">përmbledhjen</span></h1>
+        <p class="lead">Shto seanca dhe zakone këtu, tabela „Java jote“ përditësohet automatikisht.</p>
       </div>
     </section>
 
@@ -60,6 +60,68 @@
         <noscript><p>Planifikuesi kërkon JavaScript të aktivizuar.</p></noscript>
       </div>
     </div>
+
+    <section class="section-tight">
+      <div class="container">
+        <h2 class="h2">Java jote</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Dita</th>
+                <th scope="col">Seanca</th>
+                <th scope="col">Vaktet</th>
+                <th scope="col">Zakoni</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-day="E hënë">
+                <th scope="row">E hënë</th>
+                <td data-col="session"><span class="class-pill c-forca">Forcë, 45 min</span></td>
+                <td data-col="meals">Tërshërë me fruta; pulë me kuinoa; supë me thjerrëza</td>
+                <td data-col="habit">—</td>
+              </tr>
+              <tr data-day="E martë">
+                <th scope="row">E martë</th>
+                <td data-col="session"><span class="class-pill c-kardio">Kardio, 30 min</span></td>
+                <td data-col="meals">Kos me arra; sallatë me ton; peshk me perime</td>
+                <td data-col="habit">—</td>
+              </tr>
+              <tr data-day="E mërkurë">
+                <th scope="row">E mërkurë</th>
+                <td data-col="session"><span class="class-pill c-joga">Joga, 30 min</span></td>
+                <td data-col="meals">Vezë me bukë integrale; pasul; sallatë me pulë</td>
+                <td data-col="habit">—</td>
+              </tr>
+              <tr data-day="E enjte">
+                <th scope="row">E enjte</th>
+                <td data-col="session">—</td>
+                <td data-col="meals">Smoothie me banane; oriz me pulë; omëletë me spinaq</td>
+                <td data-col="habit">8 gota ujë</td>
+              </tr>
+              <tr data-day="E premte">
+                <th scope="row">E premte</th>
+                <td data-col="session">—</td>
+                <td data-col="meals">Tërshërë; tas me qiqra; peshk me patate</td>
+                <td data-col="habit">—</td>
+              </tr>
+              <tr data-day="E shtunë">
+                <th scope="row">E shtunë</th>
+                <td data-col="session">—</td>
+                <td data-col="meals">Kos me fruta; makarona integrale; supë perimesh</td>
+                <td data-col="habit">—</td>
+              </tr>
+              <tr data-day="E diel">
+                <th scope="row">E diel</th>
+                <td data-col="session">Pushim</td>
+                <td data-col="meals">Vezë me perime; drekë familjare; sallatë e lehtë</td>
+                <td data-col="habit">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">

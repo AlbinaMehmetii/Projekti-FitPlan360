@@ -124,6 +124,10 @@ const PROGRAMS = [
   { id: 3, title: "HIIT 25", category: "hiit", level: "Mesatar", weeks: 4, home: true, img: "../assets/img/hiit.jpeg", desc: "Seanca 25-minutëshe për ditët me pak kohë." },
   { id: 4, title: "Mobilitet & Joga", category: "joga", level: "Fillestar", weeks: 12, home: true, img: "../assets/img/yoga.jpeg", desc: "Shpinë më e lirë dhe gjumë më i thellë." },
   { id: 5, title: "Forca Pro 5×", category: "forca", level: "I avancuar", weeks: 10, home: false, img: "../assets/img/strength.jpeg", desc: "Program intensiv për ndërtim maksimal të forcës." }
+ { id: 1, title: "Forca Bazë 3×", category: "forca", level: "Fillestar", weeks: 8, home: false, img:"../assets/img/strength.jpeg", desc: "Tre seanca në javë me ushtrimet që ndërtojnë themelet." },
+ { id: 2, title: "Nga 0 në 5 km", category: "kardio", level: "Fillestar", weeks: 6, home: true, img: "../assets/img/run.jpeg", desc: "Ec, vrap, përsërit. Deri në 5 km pa ndalur." },
+ { id: 3, title: "HIIT 25", category: "hiit", level: "Mesatar", weeks: 4, home: true, img: "../assets/img/heoe.jpeg", desc: "Seanca 25-minutëshe për ditët me pak kohë." },
+ { id: 4, title: "Mobilitet & Joga", category: "joga", level: "Fillestar", weeks: 12, home: true, img: "../assets/img/yogaa.jpeg", desc: "Shpinë më e lirë dhe gjumë më i thellë." }
 ];
 
 
